@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buildgate"
+version = "0.1.0"
+description = "Anti-gaming build gate for AI-generated code: deterministic verify + tautology/no-import monitor + fail-closed cross-model judge"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Amarel Taylor Scott"}]
+requires-python = ">=3.9"
+keywords = ["ci", "code-quality", "llm", "agents", "testing", "reward-hacking",
+            "ai-generated-code", "verification"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/buildgate"
+
+[project.scripts]
+buildgate = "buildgate.cli:main"
+
+[tool.setuptools]
+packages = ["buildgate"]
+
+[tool.pytest.ini_options]
+# never collect the fixture mini-projects (they contain deliberately failing
+# and uncompilable files — buildgate's own tests run them via subprocesses)
+norecursedirs = ["fixtures", ".git", "build", "dist"]
