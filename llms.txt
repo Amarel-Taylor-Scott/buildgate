@@ -1,0 +1,20 @@
+# buildgate
+
+> Pure-stdlib four-layer anti-gaming build gate for AI-generated Python projects: independent test execution (`verify`), tautology/import check (`monitor`), fail-closed cross-model LLM veto (`judge`), and credential scanning (`secretscan`).
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/buildgate/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/buildgate/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/buildgate/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `buildgate <dir> [--json] [--min-asserts N] [--require-readme] [--judge-model M --judge-url URL]`
+- Python: `from buildgate import gate, verify, monitor, judge, secretscan`
+
+## Ecosystem and Calibration
+
+- Enforces fail-closed cross-model judging and pairs quality scores with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
