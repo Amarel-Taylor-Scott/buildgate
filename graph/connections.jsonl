@@ -1,0 +1,18 @@
+{"from": "github:Amarel-Taylor-Scott/buildgate", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#cli", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#library", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#live-smoke-recorded-honestly", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#port-notes-vs-the-production-source", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#the-four-layers", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/README.md#where-this-comes-from", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/SKILL.md", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/__init__.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/cli.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/gate.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/judge.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/monitor.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/secretscan.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/buildgate/verify.py", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/buildgate/tests", "to": "github:Amarel-Taylor-Scott/buildgate", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

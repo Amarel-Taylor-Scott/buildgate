@@ -22,4 +22,4 @@ python3 -m pytest tests/ -q
 
 - Map `buildgate`'s cross-model quality score (`0.0-1.0`) directly onto a continuous `0-100` analog confidence scale (`70%` default usable confidence floor) alongside deterministic verify/monitor/secretscan verdicts so builds fail closed whenever evidence or judge reachability drops.
 - Archive JSON gate verdicts and remediation logs inside a Multi-Silo Org Brain via [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`).
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

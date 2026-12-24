@@ -171,7 +171,7 @@ the gate closed.
 
 - **Continuous calibration**: Pair `buildgate`'s deterministic `verify`, `monitor`, and `secretscan` layers with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) on cross-model judge quality scores so questionable AI-generated builds fail closed with full evidence.
 - **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Index JSON gate verdicts and project build receipts across repos with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Index JSON gate verdicts and project build receipts across repos with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
 
 ## License
 
